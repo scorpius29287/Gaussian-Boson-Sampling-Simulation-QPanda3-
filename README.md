@@ -2,8 +2,6 @@
 
 **主题**：从连续变量截断模拟（NumPy/SciPy）到量子比特编码实现（QPanda3）
 
-**日期**：2026-12-02
-
 **运行环境**：Python 3 / pyqpanda3 0.5.1 / numpy 2.2.6 / scipy 1.15.3 / matplotlib 3.10.9，CPUQVM 模拟器（2 核 CPU，无 GPU）
 
 ## 一、报告概览
